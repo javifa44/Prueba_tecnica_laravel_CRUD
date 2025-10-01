@@ -9,7 +9,7 @@ use App\Http\Controllers\ServicioController;
 
 // Ruta principal -> menú principal
 Route::get('/', function () {
-    return view('home'); // 👈 este archivo lo vas a crear en resources/views/home.blade.php
+    return view('home');
 });
 
 // Rutas RESTful para todas las entidades
