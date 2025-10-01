@@ -55,7 +55,7 @@ class ClienteController extends Controller
     //primero validamos los datos luego lo mandamos a la base de datos como actualizacion
     public function update(Request $request, $id)
     {
-        // ✅ Validaciones (igual que en store, pero ignorando el email del mismo cliente)
+        // Validaciones
         $request->validate([
             'nombre'   => 'required|string|max:100',
             'telefono' => 'nullable|digits:8',
